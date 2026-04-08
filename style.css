@@ -1,0 +1,45 @@
+:root {
+    --blue-header: linear-gradient(to right, #2c5ba9, #4a90e2);
+    --blue-btn: #3b71ca;
+    --gray-bg: #f0f2f5;
+    --white: #ffffff;
+}
+
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: var(--gray-bg); margin: 0; padding: 0; }
+
+/* Cabeçalho Gradiente */
+.navbar { background: var(--blue-header); color: white; padding: 10px 50px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+.navbar a { color: white; text-decoration: none; margin: 0 15px; font-weight: 500; }
+.navbar a.active { border-bottom: 2px solid white; padding-bottom: 5px; }
+
+/* Containers */
+.container { max-width: 1000px; margin: 20px auto; padding: 20px; }
+.card { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+h2 { color: #2c5ba9; margin-top: 0; margin-bottom: 20px; font-weight: 600; }
+
+/* Formulários */
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.form-group { display: flex; flex-direction: column; }
+.form-group label { font-weight: bold; margin-bottom: 8px; color: #555; font-size: 14px; }
+.form-group input, .form-group select { padding: 12px; border: 1px solid #ced4da; border-radius: 5px; font-size: 14px; transition: 0.3s; }
+.form-group input:focus { border-color: var(--blue-btn); outline: none; box-shadow: 0 0 5px rgba(59,113,202,0.2); }
+
+/* Botões */
+.btn-group { grid-column: span 2; display: flex; justify-content: center; gap: 10px; margin-top: 30px; border-top: 1px solid #eee; padding-top: 20px; }
+.btn { padding: 10px 25px; border-radius: 4px; border: none; cursor: pointer; font-weight: 500; transition: 0.2s; text-decoration: none; display: inline-block; }
+.btn-save { background: var(--blue-btn); color: white; }
+.btn-save:hover { background: #2c5ba9; }
+.btn-light { background: #e9ecef; color: #495057; border: 1px solid #dee2e6; }
+.btn-light:hover { background: #dde2e6; }
+
+/* Tabelas e Badges */
+.data-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+.data-table th { background: #f8f9fa; color: #333; padding: 12px; text-align: left; border: 1px solid #dee2e6; }
+.data-table td { padding: 12px; border: 1px solid #dee2e6; color: #555; vertical-align: middle; }
+.badge { padding: 5px 12px; border-radius: 4px; font-size: 12px; color: white; font-weight: bold; }
+.badge-active { background: #5cb85c; }
+.badge-inactive { background: #adb5bd; }
+
+/* Ícones de Ação */
+.btn-action { background: #f8f9fa; border: 1px solid #ddd; padding: 4px 8px; border-radius: 3px; cursor: pointer; margin-right: 3px; }
+.btn-action:hover { background: #e9ecef; }
